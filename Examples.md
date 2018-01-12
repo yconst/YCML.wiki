@@ -1,4 +1,4 @@
-###Training and activation (Objective-C, using Matrices):
+### Training and activation (Objective-C, using Matrices):
 
     YCMatrix *trainingData   = [self matrixWithCSVName:@"housing" removeFirst:YES];
     YCMatrix *trainingOutput = [trainingData getRow:13]; // Output row == 13
@@ -40,7 +40,7 @@ Cross-validation example, from data input to presentation of results:
 
     NSLog(@"Results:\n %@", [cv test:trainer input:input output:output]);
 
-###Training and activation (Swift, using Matrices):
+### Training and activation (Swift, using Matrices):
 
     var trainingData = self.matrixWithCSVName("housing", removeFirst: true)
     trainingData.shuffleColumns()
